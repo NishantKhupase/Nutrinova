@@ -17,3 +17,28 @@ Individual Submission:
 
 ## Key Takeaway
 - Bridging dynamic user behavior tracking with reliability-weighted health scoring solves the core real-world gap in everyday food ordering.
+
+
+2.Parth Bhagat
+# Project Idea Brainstorming & Final Selection
+
+## Three Brainstormed Project Ideas
+1. **Generic Restaurant Rating Aggregator**
+   - Compares local restaurants strictly on price, average star rating, and estimated delivery time.
+   - *Drawback:* Offers no personalization, allergy safety, or nutritional guidance.
+2. **Static Diet Chart Generator**
+   - Creates fixed weekly meal charts based on basic BMI inputs without adapting to user tastes.
+   - *Drawback:* Ignores evolving cravings and provides no restaurant ordering or delivery integration.
+3. **Nutrinova: AI-Based Personalized & Health-Aware Food Recommendation and Delivery System (Selected)**
+   - Unifies taste personalization, nutritional scoring, hard allergy filtering, explainable AI reasons, and ordering/delivery workflows.
+
+## Supporting Research Papers
+- **Paper 3:** *"Tell Me Why": using natural language justifications in a recipe recommender system to support healthier food choices* (Starke et al., 2024)
+  Link: https://doi.org/10.1007/s11257-023-09377-8
+  Summary: Demonstrates that plain-language explanations nudge users toward healthier meal choices.
+- **Paper 4:** *A healthy and reliable rating profile expansion approach to address data sparsity in food recommendation systems* (Ahmadian et al., 2025)
+  Link: https://doi.org/10.1007/s10115-024-02331-z
+  Summary: Uses healthy virtual ratings to solve cold-start and data sparsity for new users.
+
+## Final Decision
+- After review with the project guide, **Nutrinova** was selected as the most practical, impactful, and technically balanced capstone project.\
