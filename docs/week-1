@@ -42,3 +42,25 @@ Individual Submission:
 
 ## Final Decision
 - After review with the project guide, **Nutrinova** was selected as the most practical, impactful, and technically balanced capstone project.\
+
+
+3.Kunal Tayskar
+# Problem Description & Project Goals
+
+## Short Problem Description
+Current food delivery platforms focus heavily on dish popularity and past ratings while overlooking individual nutritional requirements, calorie limits, and food allergies. At the same time, existing health-aware recommendation studies rarely extend into real-world restaurant selection and ordering. Nutrinova addresses this gap by combining user taste preferences, nutritional analysis, health constraints, and explainable AI inside a unified food recommendation and delivery prototype.
+
+## Clear Project Goals
+1. **Personalized Preference Modeling:** Deliver meal suggestions aligned with individual tastes, cuisines, and past interaction history.
+2. **Health-Aware & Allergy-Safe Filtering:** Enforce dietary restrictions and allergies as hard filters while ranking dishes by nutritional suitability.
+3. **Hybrid Scoring Engine:** Balance preference match, health score, nutritional value, and community rating through a unified weighted formula.
+4. **Explainable Recommendations:** Provide simple, natural-language justifications answering *"why this food?"* for every suggested item.
+5. **Integrated Delivery Workflow:** Connect top recommendations directly with restaurant pricing, availability, order placement, and delivery tracking.
+
+## Supporting Research Papers
+- **Paper 5:** *Suggestion and invention of recipes using bi-directional LSTMs-based frameworks* (Gona & Marellapudi, 2021)
+  Link: https://doi.org/10.1007/s42452-021-04548-x
+  Summary: Shows how deep sequence models jointly handle taste attributes and calorie-related health constraints.
+- **Paper 6:** *Towards interactive explanation-based nutrition virtual coaching systems* (Buzcu et al., 2024)
+  Link: https://doi.org/10.1007/s10458-023-09634-5
+  Summary: Validates ontology-driven, explainable nutrition coaching with strong user preference over traditional recommenders.
