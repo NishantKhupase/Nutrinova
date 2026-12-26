@@ -91,3 +91,60 @@ Current food delivery platforms focus heavily on dish popularity and past rating
 - **Paper 8:** *AI nutrition recommendation using a deep generative model and ChatGPT* (Papastratis et al., 2024)
   Link: https://doi.org/10.1038/s41598-024-65438-x
   Summary: Combines VAE-GRU modeling with portion optimization and EFSA/WHO alignment for accurate meal planning.
+
+
+## Group Report Submission:
+## 1. Real-World Problem Identified
+Modern food delivery applications make it easy to browse menus and place orders, but they rank dishes almost entirely by popularity, past orders, price, and ratings. As a result, individual nutritional targets, calorie limits, and food allergies are largely overlooked. On the other hand, most health-aware food recommendation research focuses only on suggesting recipes or diet charts without connecting those recommendations to real-world restaurant selection, ordering, and delivery.
+
+## 2. Brainstormed Project Ideas & Selection Decision
+After identifying the real-world gap, the team brainstormed three project ideas and discussed them with guide **Ku. S. S. Patil**:
+
+- **Nutrinova (Selected):** An AI-based personalized, health-aware food recommendation and delivery system that integrates taste preferences, nutritional scoring, hard allergy filtering, explainable AI, and restaurant/delivery workflows.
+- **Restaurant Price Comparator:** A web aggregator comparing dish prices and delivery times across platforms without any nutritional or health-aware scoring.
+- **Static Meal Planner:** A fixed diet-chart generator based on simple rules, lacking dynamic user preference learning or ordering integration.
+
+**Final Selection:** **Nutrinova** was chosen as the most practical and impactful solution because it bridges both personalization and health-aware nutrition inside a single end-to-end food delivery prototype.
+
+## 3. Short Problem Description (3–4 Lines)
+Traditional food delivery applications prioritize dish popularity, past orders, and ratings while overlooking individual nutritional goals, calorie limits, and food allergies. Conversely, many health-aware recommendation prototypes stop at suggesting recipes without integrating restaurant selection, ordering, or delivery. Therefore, there is a need for an AI-driven system that unifies personal taste preferences, nutritional suitability, hard allergy filtering, and explainable reasoning inside a single end-to-end food delivery workflow.
+
+## 4. Project Goals & Objectives
+1. **Personalized Preference Learning:** Recommend dishes tailored to each user's taste profile, past orders, and evolving habits using hybrid filtering.
+2. **Health-Aware Scoring & Filtering:** Enforce hard filters for allergies and dietary restrictions while scoring meals on calories and macronutrients.
+3. **Explainable Recommendations:** Provide clear, natural-language reasons (*"Why this food?"*) explaining why each suggested dish fits the user.
+4. **End-to-End Ordering Integration:** Connect ranked recommendations directly to restaurant selection, pricing, ordering, and simulated/integrated delivery tracking.
+5. **Measurable Evaluation:** Validate recommendation quality and safety using Precision@K, Recall@K, NDCG@K, and allergy-violation rate.
+
+## 5. Target Users, System Scope & Limitations
+
+### Who Will Use the Project
+- **Health-Conscious Consumers:** Users tracking daily calories, protein, or balanced nutrition.
+- **College Students & Working Professionals:** Busy diners needing quick, affordable, healthy meal orders.
+- **Users with Dietary Restrictions:** Individuals managing food allergies, vegetarian/vegan diets, or sodium/sugar limits.
+
+### What the Project Will Do
+- Collect user profiles (age, height, weight, goals, allergies, dietary rules, taste preferences, and past orders) and apply hybrid scoring: `Final Score = w1(Preference Score) + w2(Health Score) + w3(Nutrition Score) + w4(Rating Score)`, where `w1 + w2 + w3 + w4 = 1`.
+- Display ranked food recommendations alongside simple natural-language explanations and nutritional breakdowns.
+- Support restaurant selection, cart checkout, order placement, and delivery status tracking.
+
+### Limitations
+- **Not Medical Advice:** Provides informational dietary guidance only; not intended for medical diagnosis or treatment.
+- **Dataset Dependency:** Recommendation accuracy depends on complete, accurate nutritional and allergen metadata.
+- **Cold-Start Sensitivity:** Initial suggestions for brand-new users remain limited until sufficient feedback or order history is recorded.
+
+## 6. Team Work Partition
+- **Nishant Khupase** — Problem Identification & Project Brainstorming — Literature Reviewed: Papers 1 & 2
+- **Parth Bhagat** — Problem Statement & Explainability Research — Literature Reviewed: Papers 3 & 4
+- **Kunal Tayskar** — Project Goals & Interactive Coaching Research — Literature Reviewed: Papers 5 & 6
+- **Om Vaidya** — Target Users, Scope, Limitations & AI Benchmarks — Literature Reviewed: Papers 7 & 8
+
+## 7. Literature Review References
+1. J. Zhang et al. (2023), *"A unified approach to designing sequence-based personalized food recommendation systems: tackling dynamic user behaviors,"* *Int. J. Mach. Learn. Cybern.*, 14(9), pp. 2903–2912. https://doi.org/10.1007/s13042-023-01808-7
+2. S. Ahmadian et al. (2022), *"Healthy Food Recommendation Using a Time-Aware Community Detection Approach and Reliability Measurement,"* *Int. J. Comput. Intell. Syst.*, 15:105. https://doi.org/10.1007/s44196-022-00168-4
+3. A. D. Starke et al. (2024), *"Tell Me Why: Using Natural Language Justifications in a Recipe Recommender System to Support Healthier Food Choices,"* *User Model. User-Adap. Inter.*, 34, pp. 407–440. https://doi.org/10.1007/s11257-023-09377-8
+4. S. Ahmadian et al. (2025), *"A healthy and reliable rating profile expansion approach to address data sparsity in food recommendation systems,"* *Knowl. Inf. Syst.* https://doi.org/10.1007/s10115-024-02331-z
+5. S. N. R. Gona & H. Marellapudi (2021), *"Suggestion and invention of recipes using bi-directional LSTMs-based frameworks,"* *SN Appl. Sci.*, 3:553. https://doi.org/10.1007/s42452-021-04548-x
+6. B. Buzcu et al. (2024), *"Towards interactive explanation-based nutrition virtual coaching systems,"* *Auton. Agents Multi-Agent Syst.*, 38:5. https://doi.org/10.1007/s10458-023-09634-5
+7. Z. Zhang et al. (2025), *"MOPI-HFRS: A Multi-objective Personalized Health-aware Food Recommendation System with LLM-enhanced Interpretation,"* *Proc. KDD '25*. https://arxiv.org/html/2412.08847v1
+8. I. Papastratis et al. (2024), *"AI nutrition recommendation using a deep generative model and ChatGPT,"* *Sci. Rep.*, 14:14620. https://doi.org/10.1038/s41598-024-65438-x
