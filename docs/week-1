@@ -64,3 +64,30 @@ Current food delivery platforms focus heavily on dish popularity and past rating
 - **Paper 6:** *Towards interactive explanation-based nutrition virtual coaching systems* (Buzcu et al., 2024)
   Link: https://doi.org/10.1007/s10458-023-09634-5
   Summary: Validates ontology-driven, explainable nutrition coaching with strong user preference over traditional recommenders.
+
+
+4. Om Vaidya 
+# Target Users, System Scope & Limitations
+
+## Target Users
+- **Health-Conscious Diners:** Everyday users seeking balanced meals that still match their flavor preferences.
+- **Students & Working Professionals:** Busy individuals ordering food frequently who need quick, budget- and calorie-aware options.
+- **Users with Dietary Restrictions:** People managing vegetarian/vegan diets, food allergies, or specific fitness and macro goals.
+
+## What the Project Will Do
+- Collect user profiles (age, height, weight, goals, allergies, preferences) and match them against a structured food and nutrition database.
+- Generate ranked, allergy-safe meal recommendations with clear nutritional breakdowns and human-readable explanations.
+- Link chosen meals to simulated or integrated restaurant selection, cart checkout, and order tracking.
+
+## Project Limitations
+- Serves strictly as an informational project prototype—not for clinical medical diagnosis, prescription, or treatment.
+- Recommendation quality depends directly on the completeness and accuracy of available food and nutritional datasets.
+- Live third-party restaurant inventory and real-time courier APIs remain future scope beyond the core prototype.
+
+## Supporting Research Papers
+- **Paper 7:** *MOPI-HFRS: A Multi-objective Personalized Health-aware Food Recommendation System with LLM-enhanced Interpretation* (Zhang et al., 2025)
+  Link: https://arxiv.org/html/2412.08847v1
+  Summary: Balances preference, personalized healthiness, and diversity while cutting hallucinations in LLM explanations.
+- **Paper 8:** *AI nutrition recommendation using a deep generative model and ChatGPT* (Papastratis et al., 2024)
+  Link: https://doi.org/10.1038/s41598-024-65438-x
+  Summary: Combines VAE-GRU modeling with portion optimization and EFSA/WHO alignment for accurate meal planning.
