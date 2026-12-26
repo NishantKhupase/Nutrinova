@@ -1,0 +1,19 @@
+Individual Submission:
+1.Nishant Khupase
+# Real-World Problem Discovery & Literature Context
+
+## Core Problem Identified
+- Modern food delivery platforms prioritize dish popularity, high ratings, and fast delivery over individual nutritional suitability and medical safety.
+- Users with calorie targets, food allergies, or chronic conditions (e.g., diabetes, hypertension) lack reliable tools to filter menus by real health impact.
+- Conversely, academic nutrition models rarely connect recommendations to practical restaurant selection, pricing, and food delivery workflows.
+
+## Supporting Research Papers
+- **Paper 1:** *A unified approach to designing sequence-based personalized food recommendation systems: tackling dynamic user behaviors* (Zhang et al., 2023)
+  Link: https://doi.org/10.1007/s13042-023-01808-7
+  Summary: Uses LSTM and collaborative filtering to track shifting short-term cravings and long-term dietary habits over time.
+- **Paper 2:** *Healthy Food Recommendation Using a Time-Aware Community Detection Approach and Reliability Measurement* (Ahmadian et al., 2022)
+  Link: https://doi.org/10.1007/s44196-022-00168-4
+  Summary: Combines time-aware community detection with reliability scoring so recommendations stay nutritionally healthy rather than purely popularity-driven.
+
+## Key Takeaway
+- Bridging dynamic user behavior tracking with reliability-weighted health scoring solves the core real-world gap in everyday food ordering.
