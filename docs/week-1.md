@@ -54,3 +54,22 @@ Traditional food delivery applications prioritize dish popularity, past orders, 
 - **Cold-Start Sensitivity:** Initial suggestions for brand-new users stay limited until feedback is recorded.
 - **Delivery Simulation:** Live third-party restaurant/delivery APIs are treated as future scope.
 - **Scope Boundary:** Focuses on a practical capstone prototype rather than clinical nutrition management.
+
+
+# 4.Kunal Tayskar
+# M1 – Project Goals & Objectives
+## 5 Clear Goals for Nutrinova
+1. **Personalized Preference Learning:** Recommend dishes tailored to user taste profiles, past orders, and habits.
+2. **Health-Aware Scoring & Filtering:** Enforce hard allergy/diet filters while scoring calories and macronutrients.
+3. **Explainable Recommendations:** Provide clear, simple reasons (*"Why this food?"*) for each suggested dish.
+4. **End-to-End Ordering Integration:** Connect ranked suggestions to restaurant selection, pricing, and delivery tracking.
+5. **Measurable Evaluation:** Validate quality and safety via Precision@K, Recall@K, NDCG@K, and allergy-violation rate.
+## Hybrid Scoring Direction
+- Candidate dishes are evaluated using a balanced weighted formula combining taste and nutrition:
+  `Final Score = w1(Preference Score) + w2(Health Score) + w3(Nutrition Score) + w4(Rating Score)`
+- Weights sum to 1 (`w1 + w2 + w3 + w4 = 1`) and will be tuned during testing.
+- Hard constraints (allergies, vegan/vegetarian rules) are applied strictly before final ranking.
+## Expected Outcome
+- Deliver a unified prototype balancing enjoyment, nutritional compliance, and ordering convenience.
+- Zero-tolerance filtering for explicitly declared allergens and restricted ingredients.
+- Clear, trustworthy recommendations that help users make informed daily food choices.
