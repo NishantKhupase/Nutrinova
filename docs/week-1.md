@@ -35,3 +35,22 @@ Traditional food delivery applications prioritize dish popularity, past orders, 
 - Helps everyday diners make safer, healthier choices without sacrificing convenience or taste.
 - Reduces the risk of accidentally ordering meals containing restricted ingredients or excess calories.
 - Bridges the practical gap between AI-driven nutrition awareness and online food delivery.
+
+
+# 3.Om Vaidya
+# M1 – Target Users, System Scope & Limitations
+## Who Will Use the Project
+- **Health-Conscious Consumers:** Users actively tracking daily calories, protein intake, or balanced nutrition.
+- **College Students & Working Professionals:** Busy diners needing quick, affordable, and healthier meal orders.
+- **Users with Dietary Restrictions:** Individuals managing food allergies, vegan/vegetarian diets, or sugar/sodium limits.
+## What the Project Will Do (System Scope)
+- Collect user profiles including goals, allergies, dietary rules, taste preferences, and past orders.
+- Apply hard filtering for allergens and dietary constraints before hybrid preference and health ranking.
+- Display ranked dishes alongside simple natural-language explanations and nutritional breakdowns.
+- Support restaurant selection, cart checkout, order placement, and simulated/integrated delivery tracking.
+## Limitations & Boundaries
+- **Not Medical Advice:** Provides informational dietary guidance only; not for medical diagnosis or treatment.
+- **Dataset Dependency:** Recommendation accuracy depends on complete, accurate nutrition and allergen data.
+- **Cold-Start Sensitivity:** Initial suggestions for brand-new users stay limited until feedback is recorded.
+- **Delivery Simulation:** Live third-party restaurant/delivery APIs are treated as future scope.
+- **Scope Boundary:** Focuses on a practical capstone prototype rather than clinical nutrition management.
